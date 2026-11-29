@@ -30,6 +30,8 @@ The associated supply voltage, input stimulus, load, EQ and volume settings, pro
 
 ## Assembled Hardware
 
+An incorrect footprint was selected with no solder-mask openings over the pads. To assemble this board, I first used a powered rotary grinding tool to remove the top-side solder mask over the required soldering areas. I immediately tinned the exposed copper to protect it from oxidation, then soldered the components.
+
 The builder supplied two photographs of the soldered board.
 
 ![Assembled board, top view](../Images/Assembly/Assembled-Board-Top.jpg)

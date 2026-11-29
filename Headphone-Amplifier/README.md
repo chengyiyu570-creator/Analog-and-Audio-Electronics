@@ -84,6 +84,8 @@ The PCB has been fabricated and soldered. The four-layer stack-up, ground and re
 
 ### Assembled Board
 
+An incorrect footprint was selected with no solder-mask openings over the pads. To assemble this board, I first used a powered rotary grinding tool to remove the top-side solder mask over the required soldering areas. I immediately tinned the exposed copper to protect it from oxidation, then soldered the components.
+
 ![Assembled headphone amplifier, top view](Images/Assembly/Assembled-Board-Top.jpg)
 
 ![Assembled headphone amplifier, angled view](Images/Assembly/Assembled-Board-Angled.jpg)
