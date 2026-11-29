@@ -1,6 +1,6 @@
 # Component Selection
 
-**Status:** selection review pending. This is not a released BOM.
+**Project status: Completed.** The table records component selection evidence and unresolved checks at project closure.
 
 | Area | Current evidence | Required decision or check |
 | --- | --- | --- |

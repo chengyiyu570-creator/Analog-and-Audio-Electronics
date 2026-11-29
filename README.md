@@ -8,7 +8,7 @@ This repository groups independent projects within one hardware discipline. Each
 
 | Project | Status |
 | --- | --- |
-| [Headphone Amplifier](Headphone-Amplifier/) | Design files imported; in development |
+| [Headphone Amplifier](Headphone-Amplifier/) | Completed; assembled and tested, with unresolved low-frequency clicking documented |
 | [Microphone Preamplifier](Microphone-Preamplifier/) | Design files imported; Development finished |
 | [Audio Filters](Audio-Filters/) | Scaffold only; source files and validation pending |
 | [Other Analog Circuits](Other-Analog-Circuits/) | Scaffold only; source files and validation pending |

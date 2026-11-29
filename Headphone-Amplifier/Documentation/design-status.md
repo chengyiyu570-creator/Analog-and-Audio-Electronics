@@ -1,4 +1,8 @@
-# Design Status - October 26, 2026
+# Design Status
+
+**Project status: Completed.** The builder has ended the project. The PCB was fabricated, soldered, and bench-tested. Output FFT testing revealed a reported anomaly below 10 Hz and repetitive audible clicking, which remained unresolved at closure.
+
+The sections below preserve the earlier design and import history, including checks that were unverified at the time.
 
 ## Portfolio Documentation Update - October 30, 2026
 

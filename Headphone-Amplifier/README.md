@@ -2,7 +2,7 @@
 
 **OPA1612-based analog design · Bass/Treble EQ · USB-C PD · LDO supply · Four-layer PCB target**
 
-**Work in Progress** — The PCB has been fabricated and soldered, with assembly photographs and initial output FFT bench photographs available. Testing identified a reported spectral anomaly below 10 Hz and an audible repetitive "tack tack" sound. The cause remains unresolved. PCB stack-up, routing, DRC, and measured performance require further verification. The final output amplifier selection still needs reconciliation across the schematic, BOM, and simulation.
+**Project Status: Completed** — The PCB has been fabricated and soldered, with assembly photographs and initial output FFT bench photographs available. Testing identified a reported spectral anomaly below 10 Hz and an audible repetitive "tack tack" sound. The project is closed with the low-frequency anomaly and audible clicking unresolved. PCB stack-up, routing, DRC, and full performance verification are undocumented at closure. Output amplifier differences across the schematic, BOM, and simulation are also unresolved.
 
 [Project index](../README.md) · [Design notes](Documentation/Design-Notes.md) · [Component selection](Documentation/Component-Selection.md) · [Test results](Documentation/Test-Results.md)
 
@@ -19,7 +19,7 @@ The EQ, USB-C power input, regulation, and reference-voltage circuits remain par
 | Stereo audio signal path | Input coupling/buffering, tone control, volume control, and headphone output |
 | Analog bass/treble EQ | Native EQ schematic and LTspice parameter-sweep circuit included |
 | USB-C / PD power | Power schematic included; negotiation and hardware behavior not yet validated |
-| LDO supply and reference voltage | Supply and Vref circuits included; ripple, noise, and thermal performance await measurement |
+| LDO supply and reference voltage | Supply and Vref circuits included; ripple, noise, and thermal performance were not documented at project closure |
 | Four-layer PCB | Design target; included PCB document requires stack-up, routing, and DRC verification |
 
 ## 03 — System Architecture
@@ -100,6 +100,8 @@ During output FFT testing, a spectral spike below **10 Hz** was reported, togeth
 See [Test Results](Documentation/Test-Results.md) for the observation record and measurement limitations. Supply voltage, input stimulus, load, control settings, probe configuration, FFT window, and raw waveform data have not yet been recorded alongside these photographs.
 
 ## 08 — Design Challenges & Revisions
+
+The project has ended. The following items record unresolved issues and unverified checks at closure.
 
 - Reconcile OPA1612-related design choices and the output-stage device with the BOM and simulation models.
 - Resolve final input/DAC architecture and physical connector wiring.

@@ -1,6 +1,6 @@
 # Design Notes
 
-**Status:** work in progress. These notes describe design intent and review work, not verified performance.
+**Status: Completed.** The project has ended. These notes retain the design intent and checks that were unverified at closure.
 
 ## Signal Path and EQ
 
@@ -14,7 +14,7 @@ The Power and Vref sheets cover USB-C / PD input, protection, regulation, and bu
 
 Four layers are the intended approach. Record the actual stack-up after inspecting the board. Review return paths, analog signal placement, supply routing, local decoupling, connector footprints, and mechanical clearances. Save electrical-validation and DRC results with the reviewed revision.
 
-## Remaining Integration Work
+## Integration Details Unconfirmed at Closure
 
 Confirm the STM32 device, source connector, DAC architecture, sample rate, and physical top-level signal connections.
 

@@ -1,13 +1,13 @@
 # Test Results
 
-**Current status: assembled-board photographs and initial output FFT bench photographs are available. A low-frequency anomaly and repetitive clicking remain unresolved.**
+**Project status: Completed.** Assembled-board photographs and output FFT bench photographs are available. The project ended with a low-frequency anomaly and repetitive clicking unresolved.
 
-The table below tracks the remaining validation work.
+The table below records validation coverage at project closure.
 
 | Check | Required record | Status |
 | --- | --- | --- |
-| Altium validation and PCB DRC | Tool version, revision, settings, messages, unresolved exceptions | Pending |
-| LTspice AC / transient runs | Circuit revision, models, stimulus, load, axes, traces | Pending rerun |
+| Altium validation and PCB DRC | Tool version, revision, settings, messages, unresolved exceptions | Not recorded at closure |
+| LTspice AC / transient runs | Circuit revision, models, stimulus, load, axes, traces | Rerun not recorded at closure |
 | Frequency response and EQ range | Source amplitude, control positions, load, sweep | Not measured |
 | Output and clipping | Supply voltage, load, waveform, clipping criterion | Not measured |
 | Noise | Bandwidth, weighting, input termination, gain, load, instrument floor | Not measured |
@@ -26,7 +26,7 @@ During output FFT testing, the builder reported an abnormal spectral spike below
 
 The exact peak frequency and amplitude have not been extracted. The supplied photographs provide limited detail in the region below 10 Hz. The cause of the spectral anomaly and its relationship to the audible clicking remain unresolved.
 
-The associated supply voltage, input stimulus, load, EQ and volume settings, probe attenuation/coupling, FFT window and record configuration, and raw waveform data are pending documentation.
+The associated supply voltage, input stimulus, load, EQ and volume settings, probe attenuation/coupling, FFT window and record configuration, and raw waveform data were not recorded at project closure.
 
 ## Assembled Hardware
 
