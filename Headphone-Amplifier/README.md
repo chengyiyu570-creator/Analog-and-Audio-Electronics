@@ -2,7 +2,7 @@
 
 **OPA1612-based analog design · Bass/Treble EQ · USB-C PD · LDO supply · Four-layer PCB target**
 
-**Work in Progress** — Native circuit, PCB, and simulation files are available. PCB stack-up, routing, DRC, fabrication, and measured performance have not been verified. The final output amplifier selection still needs reconciliation across the schematic, BOM, and simulation.
+**Work in Progress** — The PCB has been fabricated and soldered, with assembly photographs and initial output FFT bench photographs available. Testing identified a reported spectral anomaly below 10 Hz and an audible repetitive "tack tack" sound. The cause remains unresolved. PCB stack-up, routing, DRC, and measured performance require further verification. The final output amplifier selection still needs reconciliation across the schematic, BOM, and simulation.
 
 [Project index](../README.md) · [Design notes](Documentation/Design-Notes.md) · [Component selection](Documentation/Component-Selection.md) · [Test results](Documentation/Test-Results.md)
 
@@ -77,15 +77,25 @@ Custom symbols remain beside the circuits; model files are in [Models](Simulatio
 
 Open [PCB1.PcbDoc](Hardware/Altium/PCB1.PcbDoc) with the project and included [libraries](Hardware/Altium/Libraries/).
 
-The four-layer stack-up, ground and return paths, power distribution, decoupling, component placement, routing, and DRC must be reviewed and documented before fabrication. [Images/PCB](Images/PCB/) is reserved for top/bottom and 3D views; [Images/Assembly](Images/Assembly/) is reserved for real board photos.
+The PCB has been fabricated and soldered. The four-layer stack-up, ground and return paths, power distribution, decoupling, component placement, routing, and DRC still require review and documentation. [Images/PCB](Images/PCB/) is reserved for layout and 3D views.
 
 [Hardware/Manufacturing](Hardware/Manufacturing/) contains reserved Gerber and Drill directories. Add the actual BOM, pick-and-place file, and stack-up PDF only when exported and checked for a specific board revision.
 
+
+### Assembled Board
+
+![Assembled headphone amplifier, top view](Images/Assembly/Assembled-Board-Top.jpg)
+
+![Assembled headphone amplifier, angled view](Images/Assembly/Assembled-Board-Angled.jpg)
 ## 07 — Measurements
 
-No bench results have been recorded here. [Measurements](Measurements/) is reserved for real data; [Test-Results.md](Documentation/Test-Results.md) records the current status and proposed test plan.
+During output FFT testing, a spectral spike below **10 Hz** was reported, together with a repetitive audible **"tack tack"** sound. The photographs show the output waveform, FFT display, and bench setup using a RIGOL DHO924 oscilloscope. The exact peak frequency, amplitude, and relationship to the audible symptom remain to be established.
 
-Planned checks include frequency response, clipping and output load behavior, supply ripple, noise, and distortion with documented equipment and conditions. Simulation curves must not be labeled as hardware measurements.
+![Output waveform and FFT closeup](Measurements/Output-FFT-Closeup.jpg)
+
+![Output FFT bench setup](Measurements/Output-FFT-Bench-Setup.jpg)
+
+See [Test Results](Documentation/Test-Results.md) for the observation record and measurement limitations. Supply voltage, input stimulus, load, control settings, probe configuration, FFT window, and raw waveform data have not yet been recorded alongside these photographs.
 
 ## 08 — Design Challenges & Revisions
 
@@ -93,7 +103,7 @@ Planned checks include frequency response, clipping and output load behavior, su
 - Resolve final input/DAC architecture and physical connector wiring.
 - Check resistor/capacitor part numbers and potentiometer, headphone, and USB-C footprints.
 - Verify the PCB stack-up and run electrical validation and DRC.
-- Record reproducible simulation plots, then fabrication and bench evidence.
+- Investigate the reported low-frequency output anomaly and repetitive clicking, and record reproducible simulation and bench data.
 
 The [design-status record](Documentation/design-status.md) retains historical context. See [IMPORT.md](IMPORT.md) for provenance and the directory reorganization. No Rev1/Rev2 fabrication release is claimed. Use project-scoped commits and publish manufacturing files in a release only after a reproducible production revision is ready.
 
@@ -126,8 +136,8 @@ Headphone-Amplifier/
 │   └── simulation.md
 ├── Images/                     # Existing schematic images retained
 │   ├── PCB/                    # Reserved
-│   └── Assembly/               # Reserved
-└── Measurements/               # Reserved
+│   └── Assembly/               # Soldered board photographs
+└── Measurements/               # Output FFT and bench setup photographs
 ```
 
 Reserved directories contain only .gitkeep so Git can retain them. There are no empty PNG, PDF, or CSV files.

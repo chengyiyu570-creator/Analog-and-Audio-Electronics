@@ -1,8 +1,8 @@
 # Test Results
 
-**Current status: no verified hardware measurements or new simulation plots are published.**
+**Current status: assembled-board photographs and initial output FFT bench photographs are available. A low-frequency anomaly and repetitive clicking remain unresolved.**
 
-The following is a test plan, not results.
+The table below tracks the remaining validation work.
 
 | Check | Required record | Status |
 | --- | --- | --- |
@@ -14,6 +14,27 @@ The following is a test plan, not results.
 | Distortion | Frequency, output level, load, bandwidth, instrument capability | Not measured |
 | Supply and protection | PD behavior, startup/shutdown, ripple, load, temperature, protection response | Not measured |
 
+## Output FFT and Audible Clicking
+
+Four photographs were added to the project on 2026-11-29. The measurement and assembly dates and the board revision were not supplied.
+
+During output FFT testing, the builder reported an abnormal spectral spike below **10 Hz** and a repetitive audible **"tack tack"** sound. The instrument shown is a **RIGOL DHO924**, with CH1 and FFT(CH1) displayed.
+
+![Output waveform and FFT closeup](../Measurements/Output-FFT-Closeup.jpg)
+
+![Output FFT bench setup](../Measurements/Output-FFT-Bench-Setup.jpg)
+
+The exact peak frequency and amplitude have not been extracted. The supplied photographs provide limited detail in the region below 10 Hz. The cause of the spectral anomaly and its relationship to the audible clicking remain unresolved.
+
+The associated supply voltage, input stimulus, load, EQ and volume settings, probe attenuation/coupling, FFT window and record configuration, and raw waveform data are pending documentation.
+
+## Assembled Hardware
+
+The builder supplied two photographs of the soldered board.
+
+![Assembled board, top view](../Images/Assembly/Assembled-Board-Top.jpg)
+
+![Assembled board, angled view](../Images/Assembly/Assembled-Board-Angled.jpg)
 ## Evidence Locations
 
 - [Simulation/Results](../Simulation/Results/): exported simulation plots.
