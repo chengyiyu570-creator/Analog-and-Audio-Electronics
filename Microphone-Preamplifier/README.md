@@ -36,6 +36,14 @@ To document: board dimensions, layer stack, power and ground return paths, place
 
 Native project files should be placed in [Hardware/Altium](Hardware/Altium/).
 
+### Assembled Prototype
+
+![Assembled microphone-to-speaker amplifier prototype with test wiring](Images/Assembled-Prototype.jpg)
+
+The photograph shows the soldered prototype with discrete MOSFET amplification stages, the D1–D4 diode bias network, complementary BJT output devices, and an adjustable trimmer. An HW-397 USB-C power module is mounted on the left, with external wiring connected at the microphone input and output connections for bench testing.
+
+During debugging, the output returned to approximately 6 V DC with the microphone disconnected, while reconnecting the microphone caused instability. The prototype's stability issue remained unresolved at the end of testing. See [Debugging Notes](Documentation/Debugging-Notes.md) for the recorded measurements and isolation test.
+
 ## 4. Simulation
 
 The supplied LTspice screenshots show a 12 V supply, an 8 Ω resistive load, and a 2 kHz sine source with 5 mV peak amplitude. These are simulation settings, not confirmed bench conditions.
@@ -70,7 +78,7 @@ These screenshots do not establish hardware stability, distortion, or measured o
 
 ## 7. Repository Structure
 
-- [Images](Images/): supplied schematic, PCB layout, and simulation screenshots.
+- [Images](Images/): assembled prototype photograph, schematic, PCB layout, and simulation screenshots.
 - [Documentation/Debugging-Notes.md](Documentation/Debugging-Notes.md): bench observations and debugging results.
 - [Documentation/Simulation-Notes.md](Documentation/Simulation-Notes.md): screenshot evidence and reproducibility outline.
 - [Hardware/Altium](Hardware/Altium/): reserved for native hardware sources.
