@@ -1,8 +1,20 @@
 # Design Status
 
-**Project status: Completed.** The builder has ended the project. The PCB was fabricated, soldered, and bench-tested. Output FFT testing revealed a reported anomaly below 10 Hz and repetitive audible clicking, which remained unresolved at closure.
+**Project status: Bench testing paused.** The earlier closure record is retained as history. A December 9-10, 2026 diagnostic session added a volume-wiring finding, grounded-input FFTs and supply/reference checks. Repair verification, calibrated performance measurements and isolation of the earlier clicking remain pending.
 
 The sections below preserve the earlier design and import history, including checks that were unverified at the time.
+
+## Bench-Test Update - December 9-10, 2026
+
+The builder supplied 16 bench photographs and one LTspice treble-response plot. [Test Results](Test-Results.md#december-9-10-2026-bench-test-update) records all 17 figures, acquisition conditions, approximate screen readings and interpretation limits.
+
+- Power-bank USB-C PD at 15 V was reported; the protected output-buffer rail, regulated 12 V rail and nominal 6 V Vref were inspected.
+- A floating master-volume fixed terminal was identified where Vref was intended. Repair and stereo attenuation checks were not confirmed.
+- Direct and reference-subtracted FFTs showed treble-dependent spectrum changes, wideband rail/reference disturbance and a broad 2-8 kHz treble residual elevation.
+- The output stage was described as OPA1656. The saved DAC_Amp simulation uses OPA1622 and a 32-ohm load; physical markings and the as-built netlist remain unverified.
+- No calibrated audio-noise, SNR, THD+N or completed fault-isolation result was supplied. The earlier below-10 Hz anomaly and clicking remain unresolved; bench testing was paused.
+
+This update changes documentation and adds supplied images; no circuit repair, PCB modification or new simulation run is claimed.
 
 ## Portfolio Documentation Update - October 30, 2026
 

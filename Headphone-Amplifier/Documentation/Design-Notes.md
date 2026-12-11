@@ -1,6 +1,6 @@
 # Design Notes
 
-**Status: Completed.** The project has ended. These notes retain the design intent and checks that were unverified at closure.
+**Status: Bench testing paused.** These notes retain the earlier design intent and unverified checks. See the [December bench-test update](Test-Results.md#december-9-10-2026-bench-test-update) for subsequent observations; repair verification and full performance measurements remain pending.
 
 ## Signal Path and EQ
 
